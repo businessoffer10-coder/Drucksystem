@@ -1601,7 +1601,6 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 
 /* ── Tab „Drucken“ ── */
 #stab-8{order:1;}
-#stab-2,#stab-3,#stab-4,#stab-5,#stab-6,#stab-7{order:2;}
 .pt-body{gap:14px;}
 .pt-sec{display:flex;flex-direction:column;gap:12px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:16px;}
 .pt-ttl{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--t1);}
@@ -1677,6 +1676,91 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 .pt-str:focus{border-color:var(--acc);}
 .pt-sec .addr-mode.wrap{flex-wrap:wrap;height:auto;}
 
+
+/* ── Fahrer & WhatsApp ── */
+#stab-2,#stab-3,#stab-4{order:2;}
+#stab-9{order:3;}
+#stab-5,#stab-6,#stab-7{order:4;}
+.wa-ic{width:18px;height:18px;flex-shrink:0;}
+.btn.wa-btn,.btn.wa-btn:hover,.btn.wa-btn:active,.btn.wa-btn:focus{background:#25D366;color:#fff;border-color:#25D366;}
+.btn.wa-btn:hover{filter:brightness(.95);}
+.btn.wa-btn:disabled{opacity:.5;cursor:not-allowed;filter:none;}
+.drv-card{margin:12px 0 4px;padding:14px 16px;border:1.5px solid var(--border);border-radius:16px;background:var(--surface);display:flex;flex-direction:column;gap:10px;}
+.drv-ttl{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;font-size:14px;color:var(--t1);}
+.drv-ttl i{color:var(--acc);margin-right:6px;}
+.drv-ttl small{font-weight:600;font-size:11px;color:var(--t3);}
+.drv-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.drv-chip{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--border);background:var(--surface2);color:var(--t1);font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;}
+.drv-chip small{font-size:10px;font-weight:700;color:var(--t3);}
+.drv-chip.on{border-color:#25D366;background:#E8F9EE;color:#0E7A3B;}
+.drv-chip.on small{color:#0E7A3B;}
+.drv-act{display:flex;gap:8px;flex-wrap:wrap;}
+.drv-status{font-size:12px;color:var(--t2);line-height:1.45;}
+.drv-status b{color:var(--t1);}
+.drv-status a{color:var(--acc-text);font-weight:700;}
+#drv-list{display:flex;flex-direction:column;gap:8px;}
+.drv-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);}
+.drv-row.off{opacity:.55;}
+.drv-av{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:var(--acc-l);color:var(--acc-text);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;}
+.drv-info{flex:1;min-width:0;}
+.drv-info b{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--t1);}
+.drv-info small{display:block;font-size:12px;color:var(--t3);overflow-wrap:anywhere;}
+.drv-badge{font-size:10px;font-weight:800;background:var(--acc-l);color:var(--acc-text);border-radius:999px;padding:2px 8px;}
+.drv-bad{color:var(--red,#C0392B);font-weight:700;}
+.drv-empty{padding:14px;text-align:center;color:var(--t3);font-size:13px;border:1.5px dashed var(--border);border-radius:12px;}
+.drv-hint{font-size:12px;color:var(--t3);margin-top:4px;line-height:1.4;}
+.drv-hint.ok{color:#0E7A3B;font-weight:600;}
+.drv-hint.bad{color:var(--red,#C0392B);font-weight:600;}
+.wa-preview{margin:6px 0 0;padding:12px 14px;border-radius:12px;background:#DCF8C6;color:#111;font:13px/1.5 Arial,Helvetica,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #BFE5A8;}
+.drv-pick{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;background:var(--surface2);cursor:pointer;font-family:inherit;text-align:left;color:var(--t1);}
+.drv-pick:hover{border-color:#25D366;}
+.drv-pick b{display:block;font-size:14px;}
+.drv-pick small{display:block;font-size:12px;color:var(--t3);}
+.drv-pick i,.drv-pick .wa-ic{font-size:20px;color:var(--acc);}
+
+
+/* ── Bestellverlauf (nur Liste) ── */
+.vl-bar{padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:10px;flex-shrink:0;}
+.vl-search{position:relative;}
+.vl-search i{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--t3);font-size:16px;pointer-events:none;}
+.vl-search input{width:100%;height:42px;padding:0 12px 0 38px;border:1.5px solid var(--border);border-radius:12px;background:var(--surface2);font-family:inherit;font-size:14px;color:var(--t1);outline:none;}
+.vl-search input:focus{border-color:var(--acc);}
+.vl-chips{display:flex;gap:6px;flex-wrap:wrap;}
+.vl-opt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;font-weight:600;color:var(--t2);}
+.vl-opt .tgl{flex-shrink:0;}
+.vl-opt small{flex-basis:100%;font-weight:400;font-size:11.5px;color:var(--t3);line-height:1.45;}
+.vl-card{display:flex;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--surface);}
+.vl-ic{width:40px;height:40px;background:var(--acc-l);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.vl-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;}
+.vl-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--t1);}
+.vl-time{font-size:11px;color:var(--t3);}
+.vl-tag{font-size:11px;background:var(--surface2);padding:1px 7px;border-radius:10px;color:var(--t2);}
+.vl-drv{font-size:11px;background:#E8F9EE;color:#0E7A3B;padding:1px 7px;border-radius:10px;font-weight:700;}
+.vl-l{display:flex;gap:6px;font-size:12.5px;color:var(--t2);line-height:1.4;}
+.vl-l i{flex-shrink:0;color:var(--t3);font-size:14px;margin-top:1px;}
+.vl-l span{min-width:0;overflow-wrap:anywhere;}
+.vl-items{margin:3px 0;padding:6px 10px;background:var(--surface2);border-radius:8px;display:flex;flex-direction:column;gap:2px;}
+.vl-it{display:flex;gap:8px;font-size:12.5px;color:var(--t1);}
+.vl-it b{min-width:26px;color:var(--acc-text);}
+.vl-it span{flex:1;min-width:0;overflow-wrap:anywhere;}
+.vl-it i{display:block;font-style:normal;color:var(--t3);font-size:11.5px;}
+.vl-act{display:flex;flex-direction:column;gap:4px;align-items:flex-end;flex-shrink:0;}
+.vl-empty{padding:30px;text-align:center;color:var(--t3);}
+#pg4 .tb-end{gap:8px;flex-shrink:0;}
+#pg4 .tb-end .btn{white-space:nowrap;flex-shrink:0;}
+@media (max-width:520px){#history-count{display:none;}}
+
+
+/* ── Kundenerkennung ── */
+.cust-sug{display:flex;flex-direction:column;gap:6px;margin-top:6px;}
+.cust-it{display:flex;align-items:flex-start;gap:10px;width:100%;padding:10px 12px;border:1.5px solid var(--acc);border-radius:12px;background:var(--acc-ll);cursor:pointer;text-align:left;font-family:inherit;font-size:13px;color:var(--t1);}
+.cust-it:hover{background:var(--acc-l);}
+.cust-it>i{color:var(--acc);font-size:18px;flex-shrink:0;margin-top:1px;}
+.cust-it span{min-width:0;overflow-wrap:anywhere;}
+.cust-it em{font-style:normal;font-size:11px;font-weight:700;color:var(--acc-text);background:var(--acc-l);border-radius:999px;padding:1px 7px;margin-left:4px;}
+.cust-it small{display:flex;align-items:flex-start;gap:4px;margin-top:2px;font-size:12px;color:var(--t2);}
+.cust-it small i{font-size:13px;color:var(--t3);flex-shrink:0;margin-top:1px;}
+
 /* ═══ PRINT FIXES (must stay last) ═══ */
 @media print{
   html body .ft-inv{display:none!important;}
@@ -1749,7 +1833,8 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
                 <div class="inp-wrap"><i class="ti ti-user inp-ic"></i><input class="f-inp f-inp-ic" id="l-name" type="text" placeholder="Kundenname…" oninput="updateLiefSum()"/></div>
               </div>
               <div class="f-row"><span class="f-lbl">Telefon *</span>
-                <div class="inp-wrap"><i class="ti ti-phone inp-ic"></i><input class="f-inp f-inp-ic" id="l-phone" type="tel" placeholder="+49 …" oninput="updateLiefSum()"/></div>
+                <div class="inp-wrap"><i class="ti ti-phone inp-ic"></i><input class="f-inp f-inp-ic" id="l-phone" type="tel" placeholder="+49 …" autocomplete="off" oninput="updateLiefSum();custSuggest('l')" onblur="setTimeout(function(){custHide('l')},250)"/></div>
+                <div class="cust-sug" id="cust-sug-l" style="display:none;"></div>
               </div>
             </div>
             <div class="divider"></div>
@@ -1867,7 +1952,8 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
                 <div class="inp-wrap"><i class="ti ti-user inp-ic"></i><input class="f-inp f-inp-ic" id="abh-name" type="text" placeholder="Kundenname…" oninput="syncAbholenToInvoice()"/></div>
               </div>
               <div class="f-row"><span class="f-lbl">Telefon</span>
-                <div class="inp-wrap"><i class="ti ti-phone inp-ic"></i><input class="f-inp f-inp-ic" id="abh-phone" type="tel" placeholder="+49 …" oninput="syncAbholenToInvoice()"/></div>
+                <div class="inp-wrap"><i class="ti ti-phone inp-ic"></i><input class="f-inp f-inp-ic" id="abh-phone" type="tel" placeholder="+49 …" autocomplete="off" oninput="syncAbholenToInvoice();custSuggest('a')" onblur="setTimeout(function(){custHide('a')},250)"/></div>
+                <div class="cust-sug" id="cust-sug-a" style="display:none;"></div>
               </div>
             </div>
             <div class="f-row">
@@ -2039,6 +2125,15 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
           </div>
         </div>
         <div class="note-s" id="note-strip"><div class="nl">Anmerkung</div><div class="nt" id="note-txt">—</div></div>
+        <div class="drv-card" id="drv-card" style="display:none;">
+          <div class="drv-ttl"><span><i class="ti ti-bike"></i>Fahrer</span><small>Bestellung per WhatsApp senden</small></div>
+          <div class="drv-chips" id="drv-chips"></div>
+          <div class="drv-act">
+            <button class="btn wa-btn" id="drv-send" onclick="waSendSelected()"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>An Fahrer senden</button>
+            <button class="btn btn-ghost" id="drv-copy" onclick="waCopySelected()"><i class="ti ti-list-details"></i>Text kopieren</button>
+          </div>
+          <div class="drv-status" id="drv-status"></div>
+        </div>
 
       </div>
       <div class="inv-foot">
@@ -2075,6 +2170,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
           <button class="set-tab" id="stab-6" onclick="selSetTab(6)"><i class="ti ti-tools-kitchen-2"></i><span>Produkte</span></button>
           <button class="set-tab" id="stab-7" onclick="selSetTab(7)"><i class="ti ti-palette"></i><span>Design</span></button>
           <button class="set-tab" id="stab-8" onclick="selSetTab(8)"><i class="ti ti-printer"></i><span>Drucken</span></button>
+          <button class="set-tab" id="stab-9" onclick="selSetTab(9)"><i class="ti ti-bike"></i><span>Fahrer</span></button>
         </nav>
         <div class="set-content" id="set-content">
 
@@ -2460,6 +2556,44 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
             </div>
           </div>
 
+          <!-- Tab 9: Fahrer -->
+          <div class="set-panel" id="spanel-9">
+            <div class="sp-hdr">🛵 Fahrer & WhatsApp</div>
+            <div class="sp-body pt-body">
+
+              <section class="pt-sec">
+                <div class="pt-ttl"><i class="ti ti-bike"></i>Fahrer<small>erscheinen auf der Rechnungsseite</small></div>
+                <div id="drv-list"></div>
+                <button class="btn btn-p btn-sm" style="align-self:flex-start;" onclick="drvOpen()"><i class="ti ti-plus"></i>Fahrer hinzufügen</button>
+              </section>
+
+              <section class="pt-sec">
+                <div class="pt-ttl"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--acc);"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>Nachricht<small>Inhalt der WhatsApp-Nachricht</small></div>
+                <div class="pt-opt"><span class="pt-k">Überschrift</span><input class="pt-str" id="wa-greet" type="text" maxlength="60" placeholder="Neue Lieferung" onchange="waSetStr('greet',this.value)"/></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Bestellnummer</span></div><div class="tgl" data-wa="no" onclick="waToggle('no')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Kundenname</span></div><div class="tgl" data-wa="name" onclick="waToggle('name')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Kundentelefon</span><span class="sp-row-dsc">Der Fahrer kann den Kunden anrufen</span></div><div class="tgl" data-wa="phone" onclick="waToggle('phone')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Lieferzeit</span></div><div class="tgl" data-wa="when" onclick="waToggle('when')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Zahlungsart & Betrag</span><span class="sp-row-dsc">Was der Fahrer kassieren muss</span></div><div class="tgl" data-wa="pay" onclick="waToggle('pay')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Artikelliste</span></div><div class="tgl" data-wa="items" onclick="waToggle('items')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Anmerkung</span></div><div class="tgl" data-wa="note" onclick="waToggle('note')"></div></div>
+                <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Navigations-Link</span><span class="sp-row-dsc">Öffnet die Karten-App (Auswahl unter „Drucken“ oder je Fahrer)</span></div><div class="tgl" data-wa="nav" onclick="waToggle('nav')"></div></div>
+                <div class="pt-opt"><span class="pt-k">Landesvorwahl (für Nummern ohne +)</span><input class="pt-str" id="wa-cc" type="text" inputmode="numeric" maxlength="4" style="width:90px;" onchange="waSetStr('cc',this.value)"/></div>
+                <div><span class="xt-lbl">Vorschau</span><pre class="wa-preview" id="wa-preview"></pre></div>
+                <button class="btn wa-btn btn-sm" style="align-self:flex-start;" onclick="waTest()"><svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>Test-Nachricht senden</button>
+              </section>
+
+              <div class="pt-tip"><i class="ti ti-info-circle" style="font-size:20px;flex-shrink:0;"></i><div><b>So funktioniert es</b><ul>
+                <li>Der Button öffnet WhatsApp (App oder Web) mit fertiger Nachricht an den Fahrer – dort einmal auf „Senden“ tippen.</li>
+                <li>Ein vollautomatischer Versand ohne diesen Tipp ist aus einer Web-Seite nicht möglich (nur über die WhatsApp-Business-API mit Server).</li>
+                <li>Nummern mit 0 am Anfang (z. B. 0170 …) werden mit der Landesvorwahl ergänzt.</li>
+                <li>Der Fahrer muss die Nummer in WhatsApp nutzen; er braucht keine App von uns.</li></ul></div></div>
+
+            </div>
+          </div>
+
+
+
 
 
         </div>
@@ -2473,13 +2607,15 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
         <span class="tb-title">Bestellverlauf</span>
         <div class="tb-end">
           <span id="history-count" style="font-size:12px;color:var(--t3);"></span>
-          <button class="btn btn-del btn-sm" onclick="clearOrderHistory()"><i class="ti ti-trash"></i>Leeren</button>
+          <button class="btn btn-del btn-sm" onclick="clearOrderHistory()" title="Verlauf leeren"><i class="ti ti-trash"></i><span class="btn-txt">Leeren</span></button>
         </div>
       </div>
-      <div style="padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--border);display:flex;gap:10px;flex-shrink:0;">
-        <div style="flex:1;text-align:center;padding:8px;background:var(--surface2);border-radius:10px;"><div style="font-size:20px;font-weight:900;color:var(--acc);" id="stat-orders">0</div><div class="sp-lbl">Bestellungen</div></div>
-        <div style="flex:1;text-align:center;padding:8px;background:var(--surface2);border-radius:10px;"><div style="font-size:20px;font-weight:900;color:var(--green);" id="stat-total">0,00 €</div><div class="sp-lbl">Umsatz</div></div>
-        <div style="flex:1;text-align:center;padding:8px;background:var(--surface2);border-radius:10px;"><div style="font-size:20px;font-weight:900;color:var(--blue);" id="stat-avg">0,00 €</div><div class="sp-lbl">Durchschnitt</div></div>
+      <div class="vl-bar">
+        <div class="vl-search"><i class="ti ti-search"></i><input id="vl-search" type="search" placeholder="Suchen: Name, Adresse, Nummer, Artikel …" oninput="vlSearch(this.value)" autocomplete="off"/></div>
+        <div class="vl-chips" id="vl-chips"></div>
+        <div class="vl-opt"><div class="tgl" id="vl-prices" onclick="vlTogglePrices()"></div><span>Preise mitspeichern</span><button class="btn btn-ghost btn-xs" onclick="vlScrub()" style="margin-left:auto;">Preise entfernen</button>
+          <small>Aus (Standard): nur die Bestellliste wird gespeichert, Nachdruck ohne Preise. An: Preise werden für den Nachdruck der Rechnung und den Betrag in der Fahrer-Nachricht gespeichert. Im Verlauf werden nie Preise oder Summen angezeigt.</small></div>
+        <div class="vl-opt"><div class="tgl on" id="vl-cust" onclick="vlToggleCust()"></div><span>Kunden an der Telefonnummer erkennen</span><small>Beim Eintippen einer bekannten Nummer werden Name und Adresse aus früheren Bestellungen vorgeschlagen bzw. eingetragen. Die Daten bleiben nur in diesem Browser; „Leeren“ löscht sie mit dem Verlauf.</small></div>
       </div>
       <div style="flex:1;overflow-y:auto;min-height:0;" id="order-history-list"></div>
     </div>
@@ -2607,6 +2743,38 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
         <button class="btn btn-p" id="osm-go" onclick="osmApply()" disabled><i class="ti ti-check"></i><span id="osm-go-txt">Übernehmen</span></button>
       </div>
     </div>
+  </div>
+</div>
+
+<!-- ══ FAHRER ══ -->
+<div class="modal-ov" id="drvOverlay" onclick="if(event.target===this)drvClose()" style="z-index:99996;">
+  <div class="modal-box" style="max-width:480px;">
+    <div class="modal-hdr">
+      <div class="modal-info"><span class="modal-name" id="drv-title">Fahrer hinzufügen</span></div>
+      <button class="modal-close" onclick="drvClose()"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="xt-field"><span class="xt-lbl">Name</span><input class="xt-inp" id="drv-name" maxlength="40" placeholder="z. B. Ahmet" onkeydown="if(event.key==='Enter')drvSaveForm()"/></div>
+      <div class="xt-field"><span class="xt-lbl">WhatsApp-Nummer</span><input class="xt-inp" id="drv-phone" type="tel" inputmode="tel" maxlength="30" placeholder="0170 1234567" oninput="drvPhoneHint()" onkeydown="if(event.key==='Enter')drvSaveForm()"/><div class="drv-hint" id="drv-hint"></div></div>
+      <div><span class="xt-lbl">Karten-App für diesen Fahrer</span>
+        <div class="addr-mode wrap" style="margin-top:6px;">
+          <button class="addr-mode-btn" data-dm="" onclick="drvFormSet('map','')">Standard</button>
+          <button class="addr-mode-btn" data-dm="google" onclick="drvFormSet('map','google')">Google Maps</button>
+          <button class="addr-mode-btn" data-dm="apple" onclick="drvFormSet('map','apple')">Apple Karten</button>
+          <button class="addr-mode-btn" data-dm="waze" onclick="drvFormSet('map','waze')">Waze</button></div></div>
+      <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Aktiv (heute im Dienst)</span><span class="sp-row-dsc">Nur aktive Fahrer erscheinen bei der Bestellung</span></div><div class="tgl" id="drv-f-active" onclick="drvFormSet('active',!drvForm.active)"></div></div>
+      <div class="sp-row"><div class="sp-row-l"><span class="sp-row-lbl">Standardfahrer</span><span class="sp-row-dsc">Wird bei jeder Lieferung vorausgewählt</span></div><div class="tgl" id="drv-f-def" onclick="drvFormSet('def',!drvForm.def)"></div></div>
+    </div>
+    <div class="modal-ftr">
+      <div></div>
+      <div style="display:flex;gap:8px;"><button class="btn" onclick="drvClose()">Abbrechen</button><button class="btn btn-p" onclick="drvSaveForm()"><i class="ti ti-check"></i>Speichern</button></div>
+    </div>
+  </div>
+</div>
+<div class="modal-ov" id="drvPickOverlay" onclick="if(event.target===this)drvPickClose()" style="z-index:99997;">
+  <div class="modal-box" style="max-width:420px;">
+    <div class="modal-hdr"><div class="modal-info"><span class="modal-name">Fahrer wählen</span><span class="modal-desc">Bestellung per WhatsApp senden</span></div><button class="modal-close" onclick="drvPickClose()"><i class="ti ti-x"></i></button></div>
+    <div class="modal-body" id="drvPickList"></div>
   </div>
 </div>
 
@@ -3077,6 +3245,8 @@ function ioSanitizeSettings(raw,W){
   if(typeof raw.autoPrint==='boolean')s.autoPrint=raw.autoPrint;
   if(typeof raw.ftSize==='string'&&FT_SIZES[raw.ftSize])s.ftSize=raw.ftSize;
   if(typeof raw.ftBold==='boolean')s.ftBold=raw.ftBold;
+  if(typeof raw.histPrices==='boolean')s.histPrices=raw.histPrices;
+  if(typeof raw.custAuto==='boolean')s.custAuto=raw.custAuto;
   if(ioObj(raw.print)){var pp={};Object.keys(PT_DEF).forEach(function(k){var v=raw.print[k],d=PT_DEF[k];
     if(typeof d==='boolean'){if(typeof v==='boolean')pp[k]=v;}
     else if(k==='paper'){if(typeof v==='string'&&(PT_PAPERS[v]||v==='custom'))pp[k]=v;}
@@ -3086,6 +3256,13 @@ function ioSanitizeSettings(raw,W){
     else if(k==='qrCountry'){if(typeof v==='string')pp[k]=ioStr(v,40);}
     else if(typeof d==='number'){var lim={w:[40,330],h:[0,1000],margin:[0,20],kitCopies:[1,3]}[k],n=ioNum(v,lim[0],lim[1],null);if(n!==null)pp[k]=Math.round(n);}});
     s.print=pp;}
+  if(Array.isArray(raw.drivers)){var dl=[];raw.drivers.slice(0,40).forEach(function(d){if(!ioObj(d))return;var id=String(d.id||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,24),nm=ioStr(d.name,40);if(!id||!nm)return;
+    dl.push({id:id,name:nm,phone:String(d.phone||'').replace(/[^0-9+()\-\s.\/]/g,'').slice(0,30),active:d.active!==false,map:['google','apple','waze'].indexOf(d.map)>=0?d.map:''});});s.drivers=dl;}
+  if(ioObj(raw.wa)){var wa={};Object.keys(WA_DEF).forEach(function(k){var v=raw.wa[k],d=WA_DEF[k];
+    if(typeof d==='boolean'){if(typeof v==='boolean')wa[k]=v;}
+    else if(k==='cc'){var cc=String(v||'').replace(/\D/g,'').slice(0,4);if(cc)wa.cc=cc;}
+    else if(k==='def'||k==='last'){wa[k]=String(v||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,24);}
+    else if(k==='greet'){if(typeof v==='string')wa.greet=ioStr(v,60).replace(/\*/g,'');}});s.wa=wa;}
   if(raw.tischCount!=null)s.tischCount=Math.round(ioNum(raw.tischCount,1,100,30));
   if(typeof raw.theme==='string'&&THEME_DEFS.some(function(t){return t.id===raw.theme;}))s.theme=raw.theme;
   else if(raw.theme!=null)W.skipped++;
@@ -3175,7 +3352,7 @@ function ioSanitizeSettings(raw,W){
 }
 function ioSanitizeOrders(arr,W){
   if(!Array.isArray(arr))return [];var out=[];
-  arr.slice(0,100).forEach(function(o){
+  arr.slice(0,HIST_MAX).forEach(function(o){
     if(!ioObj(o)||!Array.isArray(o.items)){W.skipped++;return;}var items=[];
     o.items.slice(0,200).forEach(function(x){
       if(!ioObj(x))return;var p=ioStrictNum(x.p,0,99999),q=ioStrictNum(x.q,1,999);
@@ -3184,7 +3361,7 @@ function ioSanitizeOrders(arr,W){
     if(!items.length){W.skipped++;return;}
     out.push({id:ioStr(String(o.id==null?'':o.id),30),time:ioStr(o.time,10),date:ioStr(o.date,12),
       type:['Liefern','Abholen','Hier Essen','Frei Text'].indexOf(o.type)>=0?o.type:'Liefern',items:items,
-      sub:ioNum(o.sub,0,1e7,0),del:ioNum(o.del,0,1e7,0),total:ioNum(o.total,0,1e7,0),note:ioStr(o.note,400),customer:ioStr(o.customer,120),payment:ioStr(o.payment,30),address:ioStr(o.address,160)});
+      sub:ioNum(o.sub,0,1e7,0),del:ioNum(o.del,0,1e7,0),total:ioNum(o.total,0,1e7,0),note:ioStr(o.note,400),customer:ioStr(o.customer,120),payment:ioStr(o.payment,30),address:ioStr(o.address,160),phone:ioStr(o.phone,30),when:ioStr(o.when,30),driver:ioStr(o.driver,40),table:ioStr(o.table,60),np:o.np===true,navOk:o.navOk!==false,loc:custLocClean(o.loc)});
   });
   return out;
 }
@@ -3276,6 +3453,7 @@ function selSetTab(n){
   if(n===5)xtRenderAll();
   if(n===4)ctRenderAll();
   if(n===8)ptRenderUi();
+  if(n===9)drvRenderSettings();
 }
 
 /* ══════════ THEMES ══════════ */
@@ -3380,37 +3558,158 @@ function playSound(type){
 
 /* ══════════ ORDER HISTORY ══════════ */
 var orderHistory=[];
-function loadOrderHistory(){try{var s=localStorage.getItem('pos_orders');if(s)orderHistory=JSON.parse(s);}catch(e){}}
+/* ══════════ KUNDEN ERKENNEN (aus dem Verlauf, nur lokal) ══════════
+   Es gibt keine eigene Kundendatei: Vorschläge entstehen aus den gespeicherten Bestellungen. „Verlauf leeren“ löscht daher alles. */
+var custList={l:[],a:[]};
+function custOn(){return settings.custAuto!==false;}
+function custKey(p){var s=String(p||''),n=waNorm(s,waCfg().cc);return n||s.replace(/\D/g,'');}
+/* ältere Einträge: Adresse „Straße 12, 49824 Ort“ zerlegen */
+function custParseAddr(a){
+  var s=String(a||''),p=s.split(','),right=p.length>1?p[p.length-1].trim():'',left=(p.length>1?p.slice(0,-1).join(','):s).trim();
+  var m=left.match(/^(.*\S)\s+(\d+\s*[A-Za-z]?(?:\s*[-\/]\s*\d+\s*[A-Za-z]?)?)$/);
+  return {street:m?m[1]:left,house:m?m[2].replace(/\s+/g,''):'',city:right.replace(/^\d{4,5}\s*/,'').trim()};
+}
+function custLoc(o){
+  if(o.loc&&o.loc.street)return o.loc;
+  if(!o.address)return null;var p=custParseAddr(o.address);return p.street?{m:'',city:p.city,street:p.street,house:p.house}:null;
+}
+function custLocClean(l){if(!ioObj(l))return null;var s=ioStr(l.street,80);if(!s)return null;return {m:l.m==='manual'?'manual':(l.m==='auto'?'auto':''),city:ioStr(l.city,60),street:s,house:ioStr(l.house,20)};}
+function histLoc(){
+  if(activeType!=='Liefern')return null;var v=function(id){var e=$(id);return e?e.value.trim():'';};
+  var l=addrMode==='manual'?{m:'manual',city:v('m-city'),street:v('m-street'),house:v('m-house')}:{m:'auto',city:selCity||'',street:selStreet||'',house:v('l-house2')};
+  return l.street?l:null;
+}
+function custIndex(){
+  var map={};
+  for(var i=orderHistory.length-1;i>=0;i--){   /* alt → neu: neuere Einträge überschreiben */
+    var o=orderHistory[i];if(!o||!o.phone||(o.type!=='Liefern'&&o.type!=='Abholen'))continue;
+    var k=custKey(o.phone);if(!k)continue;var c=map[k]||(map[k]={key:k,phone:o.phone,name:'',loc:null,addr:'',count:0,seq:i});
+    c.count++;c.phone=o.phone;c.seq=i;if(o.customer)c.name=o.customer;
+    if(o.type==='Liefern'){var l=custLoc(o);if(l){c.loc=l;c.addr=o.address||'';}}
+  }
+  return Object.keys(map).map(function(k){return map[k];});
+}
+function custFind(q){
+  var d=String(q||'').replace(/\D/g,'');if(d.length<4)return [];var cc=waCfg().cc,ek=waNorm(q,cc),res=[];
+  custIndex().forEach(function(c){
+    var nat=c.key.indexOf(cc)===0?'0'+c.key.slice(cc.length):c.key,ex=!!ek&&c.key===ek;
+    if(ex||nat.indexOf(d)===0||c.key.indexOf(d)===0){c.exact=ex;res.push(c);}
+  });
+  res.sort(function(a,b){return ((b.exact?1:0)-(a.exact?1:0))||(b.count-a.count)||(a.seq-b.seq);});return res.slice(0,5);
+}
+function custEmpty(w){
+  var v=function(id){var e=$(id);return !!(e&&e.value.trim());};
+  return w==='a'?!v('abh-name'):!(v('l-name')||selCity||v('l-house2')||v('m-street')||v('m-city'));
+}
+function custApplied(w,c){
+  var nm=function(id){var e=$(id);return e?e.value.trim().toLowerCase():'';};
+  if(c.name&&nm(w==='a'?'abh-name':'l-name')!==c.name.toLowerCase())return false;
+  return w==='a'||!c.addr||ptDeliveryAddress().toLowerCase()===c.addr.toLowerCase();
+}
+function custHide(w){var b=$(w==='l'?'cust-sug-l':'cust-sug-a');if(b){b.style.display='none';b.innerHTML='';}}
+function custSuggest(w){
+  var inp=$(w==='l'?'l-phone':'abh-phone'),box=$(w==='l'?'cust-sug-l':'cust-sug-a');if(!inp||!box)return;
+  var list=custOn()?custFind(inp.value):[];custList[w]=list;
+  if(!list.length){custHide(w);return;}
+  var ex=list.filter(function(c){return c.exact;});
+  if(ex.length===1&&custEmpty(w)){custApply(w,list.indexOf(ex[0]));return;}
+  if(ex.length===1&&custApplied(w,ex[0])){custHide(w);return;}
+  box.innerHTML=list.map(function(c,i){return '<button class="cust-it" onmousedown="event.preventDefault()" onclick="custApply(\''+w+'\','+i+')"><i class="ti ti-user"></i><span><b>'+esc(c.name||'(ohne Namen)')+'</b> · '+esc(c.phone)+' <em>'+c.count+'×</em>'+
+    (w==='l'&&c.addr?'<small><i class="ti ti-map-pin"></i>'+esc(c.addr)+'</small>':'')+'</span></button>';}).join('');
+  box.style.display='flex';
+}
+function custApply(w,i){
+  var c=(custList[w]||[])[i];if(!c)return;
+  if(w==='l'){
+    setVal('l-name',c.name||$('l-name').value);
+    var L=c.loc;
+    if(L){
+      var street=((ADDR_DATA[L.city]||[]).filter(function(s){return s.toLowerCase()===String(L.street).toLowerCase();})[0])||'';
+      if(L.city&&street&&cityObj(L.city)){setAddrMode('auto');selectCity(L.city);selectStreet(street);setVal('l-house2',L.house||'');}
+      else{setAddrMode('manual');setVal('m-street',L.street);setVal('m-house',L.house||'');setVal('m-city',L.city||'');}
+    }
+    updateLiefSum();
+  }else{setVal('abh-name',c.name||$('abh-name').value);syncAbholenToInvoice();}
+  custHide(w);showToast('✅ Kunde erkannt'+(c.name?': '+c.name:''));
+  setTimeout(function(){var a=document.activeElement;if(a&&a.blur&&a!==document.body)a.blur();},120);   /* Tastatur schließen (selectStreet setzt sonst den Fokus) */
+}
+function vlToggleCust(){settings.custAuto=!custOn();persistSettings();syncHistBar();showToast(custOn()?'Kundenerkennung an':'Kundenerkennung aus');}
+
+/* ══════════ BESTELLVERLAUF: nur eine Liste – keine Preise, keine Summen ══════════
+   Gespeichert wird alles zur Bestellung (Adresse, Telefon, Tisch, Zeit, Zahlungsart, Artikel mit Anmerkungen, Fahrer),
+   damit sie erneut gedruckt oder an einen Fahrer gesendet werden kann. Preise werden nur gespeichert, wenn es in den Optionen aktiviert ist,
+   und auch dann im Verlauf nie angezeigt oder addiert. */
+var HIST_MAX=2000,vlQ='',vlType='';
+function histNoPrice(o){return o.np===true||!(o.total>0);}
+function histStore(){
+  try{localStorage.setItem('pos_orders',JSON.stringify(orderHistory));return true;}
+  catch(e){orderHistory=orderHistory.slice(0,Math.max(50,Math.floor(orderHistory.length*0.8)));try{localStorage.setItem('pos_orders',JSON.stringify(orderHistory));}catch(e2){}showToast('⚠️ Speicher fast voll – älteste Einträge entfernt');return false;}
+}
 function saveOrderToHistory(){
   if(!cart.length)return;
-  var n=new Date(),sub=cart.reduce(function(s,x){return s+x.p*x.q;},0),del=activeType==='Liefern'?(selCity?getCityFee(selCity):2):0;
-  orderHistory.unshift({id:$('inv-no').textContent,time:n.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}),date:n.toLocaleDateString('de-DE'),
-    type:activeType,items:cart.map(function(x){return {n:x.n,p:x.p,q:x.q,note:x.note||''};}),sub:sub,del:del,total:sub+del,
-    note:($('gen-note')&&$('gen-note').value)||'',customer:($('ia-name')&&$('ia-name').textContent)||'',
-    payment:activeType==='Liefern'?liefPayment:'',address:ptDeliveryAddress()});
-  orderHistory=orderHistory.slice(0,100);
-  try{localStorage.setItem('pos_orders',JSON.stringify(orderHistory));}catch(e){}
+  var n=new Date(),keep=!!settings.histPrices,show=function(id){var e=$(id);return !!(e&&e.style.display!=='none');},txt=function(id){var e=$(id);return e?e.textContent.trim():'';};
+  var sub=cart.reduce(function(s,x){return s+x.p*x.q;},0),del=activeType==='Liefern'?(selCity?getCityFee(selCity):2):0,nav=ptDeliveryAddress();
+  orderHistory.unshift({id:txt('inv-no'),time:n.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}),date:n.toLocaleDateString('de-DE'),type:activeType,
+    items:cart.map(function(x){return {n:x.n,q:x.q,note:x.note||'',p:keep?x.p:0};}),np:!keep,sub:keep?sub:0,del:keep?del:0,total:keep?sub+del:0,
+    note:($('gen-note')&&$('gen-note').value.trim())||'',customer:show('ia-name-r')?txt('ia-name'):'',phone:show('ia-phone-r')?txt('ia-phone'):'',
+    address:activeType==='Liefern'?(nav||txt('ia-addr')):'',navOk:!!nav,loc:histLoc(),table:show('ia-tisch-r')?txt('ia-tisch'):'',when:activeType==='Hier Essen'?'':txt('ia-time'),
+    payment:activeType==='Liefern'?liefPayment:'',driver:(curDriver&&curDriver.name)||''});
+  orderHistory=orderHistory.slice(0,HIST_MAX);histStore();
 }
-function clearOrderHistory(){
-  if(!confirm('Bestellverlauf leeren?'))return;
-  orderHistory=[];try{localStorage.removeItem('pos_orders');}catch(e){}renderOrderHistory();showToast('🗑 Verlauf geleert');
+function histText(o){return [o.id,o.type,o.customer,o.phone,o.address,o.table,o.when,o.payment,o.driver,o.note,o.date,o.time].concat((o.items||[]).map(function(x){return x.n+' '+(x.note||'');})).join(' ').toLowerCase();}
+function histCard(o,i){
+  var e=function(s){return esc(String(s==null?'':s));},icons={'Liefern':'🚴','Abholen':'🛍','Hier Essen':'🍽','Frei Text':'✏️'},L=[];
+  var who=[o.customer,o.phone].filter(Boolean).join(' · ');
+  if(who)L.push('<div class="vl-l"><i class="ti ti-user"></i><span>'+e(who)+'</span></div>');
+  if(o.address)L.push('<div class="vl-l"><i class="ti ti-map-pin"></i><span>'+e(o.address)+'</span></div>');
+  if(o.table)L.push('<div class="vl-l"><i class="ti ti-armchair"></i><span>'+e(o.table)+'</span></div>');
+  var meta=[o.when,o.payment].filter(Boolean).join(' · ');if(meta)L.push('<div class="vl-l"><i class="ti ti-clock"></i><span>'+e(meta)+'</span></div>');
+  var items='<div class="vl-items">'+(o.items||[]).map(function(x){return '<div class="vl-it"><b>'+e(x.q)+'×</b><span>'+e(x.n)+(x.note?'<i>→ '+e(x.note)+'</i>':'')+'</span></div>';}).join('')+'</div>';
+  var note=o.note?'<div class="vl-l"><i class="ti ti-pencil"></i><span>'+e(o.note)+'</span></div>':'';
+  return '<div class="vl-card"><div class="vl-ic">'+(icons[o.type]||'🧾')+'</div><div class="vl-body"><div class="vl-head"><b>#'+e(o.id)+'</b><span class="vl-time">'+e(o.time)+(o.date?' · '+e(o.date):'')+'</span><span class="vl-tag">'+e(o.type)+'</span>'+(o.driver?'<span class="vl-drv">🛵 '+e(o.driver)+'</span>':'')+'</div>'+L.join('')+items+note+'</div>'+
+    '<div class="vl-act"><button class="btn btn-ghost btn-xs" onclick="reprintOrder('+i+')"><i class="ti ti-printer"></i>Drucken</button>'+(o.type==='Liefern'&&o.address?'<button class="btn btn-ghost btn-xs" onclick="waHistory('+i+')" title="An Fahrer senden">'+WA_SVG+'</button>':'')+
+    '<button class="btn btn-ghost btn-xs" onclick="histDelete('+i+')" title="Eintrag löschen" aria-label="Löschen"><i class="ti ti-trash"></i></button></div></div>';
+}
+function syncHistBar(){
+  var t=$('vl-prices');if(t)t.classList.toggle('on',!!settings.histPrices);var tc=$('vl-cust');if(tc)tc.classList.toggle('on',custOn());
+  var ch=$('vl-chips');if(!ch)return;var cnt={};orderHistory.forEach(function(o){cnt[o.type]=(cnt[o.type]||0)+1;});
+  ch.innerHTML=[['','Alle',orderHistory.length],['Liefern','Liefern',cnt['Liefern']||0],['Abholen','Abholen',cnt['Abholen']||0],['Hier Essen','Hier Essen',cnt['Hier Essen']||0]].map(function(c){
+    return '<button class="xt-chip'+(vlType===c[0]?' on':'')+'" onclick="vlSetType(\''+c[0]+'\')">'+c[1]+' <small>'+c[2]+'</small></button>';}).join('');
 }
 function renderOrderHistory(){
   var el=$('order-history-list');if(!el)return;
-  var total=orderHistory.reduce(function(s,o){return s+o.total;},0);
-  setText('stat-orders',orderHistory.length);setText('stat-total',fmt(total));setText('stat-avg',fmt(orderHistory.length?total/orderHistory.length:0));
-  setText('history-count',orderHistory.length+' Einträge');
-  if(!orderHistory.length){el.innerHTML='<div style="padding:30px;text-align:center;color:var(--t3);"><i class="ti ti-receipt" style="font-size:36px;opacity:.25;display:block;margin-bottom:8px;"></i>Noch keine Bestellungen</div>';return;}
-  var icons={'Liefern':'🚴','Abholen':'🛍','Hier Essen':'🍽','Frei Text':'✏️'};
-  el.innerHTML=orderHistory.map(function(o,i){
-    return '<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:.5px solid var(--border);">'+
-      '<div style="width:40px;height:40px;background:var(--acc-l);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">'+(icons[o.type]||'🧾')+'</div>'+
-      '<div style="flex:1;min-width:0;"><div style="display:flex;align-items:center;gap:6px;"><b style="font-size:13px;">#'+o.id+'</b><span style="font-size:11px;color:var(--t3);">'+o.time+'</span>'+
-      '<span style="font-size:11px;background:var(--surface2);padding:1px 7px;border-radius:10px;color:var(--t2);">'+o.type+'</span></div>'+
-      '<div style="font-size:12px;color:var(--t2);">'+o.items.length+' Artikel'+(o.customer?' · '+o.customer:'')+(o.payment?' · '+o.payment:'')+'</div></div>'+
-      '<div style="text-align:right;flex-shrink:0;"><div style="font-size:15px;font-weight:800;color:var(--acc);">'+fmt(o.total)+'</div>'+
-      '<button class="btn btn-ghost btn-xs" onclick="reprintOrder('+i+')" style="margin-top:3px;"><i class="ti ti-printer"></i>Drucken</button></div></div>';
-  }).join('');
+  var idx=[];orderHistory.forEach(function(o,i){if((!vlType||o.type===vlType)&&(!vlQ||histText(o).indexOf(vlQ)>=0))idx.push(i);});
+  setText('history-count',(idx.length===orderHistory.length?orderHistory.length:idx.length+' von '+orderHistory.length)+' Einträge');syncHistBar();
+  if(!orderHistory.length){el.innerHTML='<div class="vl-empty"><i class="ti ti-receipt" style="font-size:36px;opacity:.25;display:block;margin-bottom:8px;"></i>Noch keine Bestellungen</div>';return;}
+  if(!idx.length){el.innerHTML='<div class="vl-empty">Keine Treffer</div>';return;}
+  el.innerHTML=idx.map(function(i){return histCard(orderHistory[i],i);}).join('');
+}
+function vlSearch(v){vlQ=String(v||'').toLowerCase().trim();renderOrderHistory();}
+function vlSetType(t){vlType=t;renderOrderHistory();}
+function vlTogglePrices(){settings.histPrices=!settings.histPrices;persistSettings();syncHistBar();showToast(settings.histPrices?'Preise werden mitgespeichert':'Preise werden nicht gespeichert');}
+function vlScrub(){
+  openConfirm('🧹','Preise entfernen?','Aus allen Einträgen werden die Preise gelöscht. Nachdrucke erscheinen danach ohne Preise.','Entfernen','btn-del',function(){
+    orderHistory.forEach(function(o){o.np=true;o.sub=0;o.del=0;o.total=0;(o.items||[]).forEach(function(x){x.p=0;});});histStore();renderOrderHistory();showToast('✅ Preise aus dem Verlauf entfernt');});
+}
+function histDelete(i){
+  var o=orderHistory[i];if(!o)return;
+  openConfirm('🗑️','Eintrag löschen?','#'+o.id+' · '+o.type,'Löschen','btn-del',function(){orderHistory.splice(i,1);histStore();renderOrderHistory();});
+}
+
+/* ── Nachdruck aus dem Verlauf (ohne Preise, wenn keine gespeichert sind) ── */
+function reprintOrder(idx){
+  var o=orderHistory[idx];if(!o)return;var np=histNoPrice(o);
+  var d={name:($('set-name')&&$('set-name').value)||settings.name,logo:($('set-logo')&&$('set-logo').value)||settings.logo||'',addr:($('set-addr')&&$('set-addr').value)||'',phone:($('set-phone')&&$('set-phone').value)||'',foot:($('set-footer-msg')&&$('set-footer-msg').value)||'',
+    no:String(o.id),date:o.date,time:o.time,type:o.type,typeLbl:o.type,cust:[o.customer,o.phone,o.address,o.table,o.when].filter(Boolean),pay:o.payment||'',
+    items:(o.items||[]).map(function(x){return {n:x.n,q:x.q,p:np?0:x.p,note:x.note||''};}),np:np,sub:np?0:o.sub,del:np?0:(o.del||0),delLbl:'Liefergebühr',total:np?0:o.total,note:o.note||'',
+    nav:(o.type==='Liefern'&&o.address&&o.navOk!==false)?ptNavLink(o.address,ptCfg()):'',reprint:true};
+  ptPrint(ptInvDoc(d));
+}
+
+function loadOrderHistory(){try{var s=localStorage.getItem('pos_orders');if(s)orderHistory=JSON.parse(s);}catch(e){}}
+function clearOrderHistory(){
+  if(!confirm('Bestellverlauf leeren?'))return;
+  orderHistory=[];try{localStorage.removeItem('pos_orders');}catch(e){}renderOrderHistory();showToast('🗑 Verlauf geleert');
 }
 
 /* ══════════ CITIES & STREETS ══════════
@@ -3625,6 +3924,167 @@ function pickNewStreet(){
   if(existing)name=existing;
   else{ADDR_DATA[selCity].push(name);stSort(ADDR_DATA[selCity]);persistSettings();showToast('✅ „'+name+'“ in '+selCity+' gespeichert');}
   closeAllDD();selectStreet(name);
+}
+
+/* ══════════ FAHRER & WHATSAPP ══════════
+   Öffnet WhatsApp mit einer fertigen Nachricht (wa.me-Link) – der Versand selbst wird in WhatsApp mit einem Tipp bestätigt.
+   Ein vollautomatischer Versand wäre nur über die WhatsApp-Business-API (Server + Zugangsdaten) möglich.
+   WhatsApp-Symbol: Tabler Icons (MIT). */
+var WA_DEF={cc:'49',def:'',last:'',greet:'Neue Lieferung',no:true,name:true,phone:true,when:true,pay:true,items:false,note:true,nav:true};
+var WA_SVG='<svg class="wa-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>';
+var curDriver=null,drvSel='',drvEditId=null,drvForm={map:'',active:true,def:false},drvPickCb=null;
+
+function waCfg(){var c={},s=(typeof settings!=='undefined'&&settings.wa)||{},k;for(k in WA_DEF)c[k]=WA_DEF[k];for(k in s)if(k in WA_DEF)c[k]=s[k];return c;}
+function waSave(c){settings.wa=c;persistSettings();}
+function waDrivers(){return (settings.drivers||[]).filter(function(d){return d&&d.id&&d.name;});}
+function waActive(){return waDrivers().filter(function(d){return d.active!==false;});}
+function waDriver(id){var l=waDrivers();for(var i=0;i<l.length;i++)if(l[i].id===id)return l[i];return null;}
+
+/* Telefonnummer → internationale Ziffernfolge für wa.me (ohne +); '' wenn ungültig */
+function waNorm(num,cc){
+  var s=String(num||'').trim(),plus=s.charAt(0)==='+',d=s.replace(/\D/g,'');cc=String(cc||waCfg().cc||'49').replace(/\D/g,'')||'49';
+  if(!d)return '';
+  if(plus){}
+  else if(d.indexOf('00')===0)d=d.slice(2);
+  else if(d.charAt(0)==='0')d=cc+d.slice(1);
+  else if(!(d.indexOf(cc)===0&&d.length>=cc.length+8))d=cc+d;
+  return (d.length>=9&&d.length<=15)?d:'';
+}
+function waPretty(num){var cc=waCfg().cc,n=waNorm(num,cc);if(!n)return '';return '+'+(n.indexOf(cc)===0?cc+' '+n.slice(cc.length):n);}
+function waLink(phone,text){return 'https://wa.me/'+waNorm(phone,waCfg().cc)+'?text='+encodeURIComponent(text);}
+function waNav(addr,drv){if(!addr)return '';var c=ptCfg();return ptNavLink(addr,{qrMap:(drv&&drv.map)||c.qrMap,qrCountry:c.qrCountry});}
+
+/* Nachricht (WhatsApp-Formatierung: *fett*, Zeilenumbrüche) */
+function waMessage(o,drv,c){
+  c=c||waCfg();var L=[],t=String(c.greet||'').replace(/\*/g,'').trim()||'Lieferung';
+  L.push('🛵 *'+t+(c.no&&o.no?' #'+o.no:'')+'*');
+  L.push('📍 '+o.addr);
+  if(c.name&&o.name)L.push('👤 '+o.name+(c.phone&&o.phone?' · '+o.phone:''));else if(c.phone&&o.phone)L.push('📞 '+o.phone);
+  if(c.when&&o.when)L.push('🕒 '+o.when);
+  if(c.pay&&o.pay)L.push((o.pay==='EC-Karte'?'💳 ':'💵 ')+o.pay+(o.total>0?': '+fmt(o.total):''));
+  if(c.items&&o.items&&o.items.length){var it=o.items.slice(0,25).map(function(x){return '• '+x.q+'× '+String(x.n).replace(/^#\S+\s+/,'');});if(o.items.length>25)it.push('… +'+(o.items.length-25)+' weitere');L.push('🧾 Bestellung:\n'+it.join('\n'));}
+  if(c.note&&o.note)L.push('📝 '+o.note);
+  if(c.nav&&o.nav)L.push('🧭 '+o.nav);
+  return L.join('\n');
+}
+function waOrderData(){
+  var txt=function(id){var e=$(id);return e?e.textContent.trim():'';},nav=ptDeliveryAddress(),addr=nav||txt('ia-addr');
+  var sub=cart.reduce(function(s,x){return s+x.p*x.q;},0),del=activeType==='Liefern'?(selCity?getCityFee(selCity):2):0,nameShown=$('ia-name-r')&&$('ia-name-r').style.display!=='none';
+  return {no:txt('inv-no'),addr:addr,name:nameShown?txt('ia-name'):'',phone:($('l-phone')&&$('l-phone').value.trim())||'',when:txt('ia-time'),pay:liefPayment,total:sub+del,
+    items:cart.map(function(x){return {n:x.n,q:x.q};}),note:($('gen-note')&&$('gen-note').value.trim())||'',navAddr:nav};
+}
+function waOpen(url){var w=null;try{w=window.open(url,'_blank');}catch(e){}if(w){try{w.opener=null;}catch(e){}return true;}return false;}
+function waCopyText(text,msg){
+  msg=msg||'📋 Text kopiert';
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){showToast(msg);},function(){waCopyFallback(text,msg);});return;}
+  waCopyFallback(text,msg);
+}
+function waCopyFallback(text,msg){try{var t=document.createElement('textarea');t.value=text;t.style.cssText='position:fixed;left:-9999px;top:0;';document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);showToast(msg||'📋 Text kopiert');}catch(e){showToast('⚠️ Kopieren nicht möglich');}}
+/* Senden: drv = Fahrer (null = Kontakt in WhatsApp selbst wählen) */
+function waSendTo(drv,o){
+  var text=waMessage(Object.assign({},o,{nav:waNav(o.navAddr,drv)}),drv,waCfg());
+  var ok=waOpen(waLink(drv?drv.phone:'',text));if(!ok)waCopyText(text,'⚠️ Popup blockiert – Nachricht kopiert');
+  return ok;
+}
+
+/* ── Karte auf der Rechnungsseite ── */
+function drvSelect(id){drvSel=id;drvRenderCard();}
+function drvDefaultSel(){var a=waActive(),c=waCfg();if(drvSel==='*')return;if(drvSel&&waDriver(drvSel)&&waDriver(drvSel).active!==false)return;
+  drvSel=(c.def&&a.some(function(d){return d.id===c.def;}))?c.def:(c.last&&a.some(function(d){return d.id===c.last;}))?c.last:(a[0]?a[0].id:'');}
+function drvRenderCard(){
+  var card=$('drv-card');if(!card)return;
+  var show=activeType==='Liefern'&&cart.length>0;card.style.display=show?'':'none';if(!show)return;
+  var a=waActive(),c=waCfg();drvDefaultSel();
+  var chips=a.map(function(d){return '<button class="drv-chip'+(d.id===drvSel?' on':'')+'" onclick="drvSelect(\''+d.id+'\')"><i class="ti ti-bike"></i>'+esc(d.name)+(d.id===c.def?'<small>Standard</small>':'')+'</button>';}).join('')+
+    '<button class="drv-chip'+(drvSel==='*'?' on':'')+'" onclick="drvSelect(\'*\')"><i class="ti ti-user"></i>Kontakt wählen</button>';
+  $('drv-chips').innerHTML=chips;
+  var st=curDriver?'✓ WhatsApp für <b>'+esc(curDriver.name)+'</b> geöffnet – dort noch auf „Senden“ tippen':(a.length?'Fahrer wählen und die Bestellung per WhatsApp senden':'Noch keine Fahrer eingerichtet – <a href="#" onclick="drvGoSettings();return false;">Fahrer anlegen</a>');
+  $('drv-status').innerHTML=st;$('drv-send').disabled=!drvSel;$('drv-copy').disabled=!drvSel;
+}
+function drvGoSettings(){go(3,document.querySelectorAll('.sb-btn')[3]);selSetTab(9);}
+function waSendSelected(){
+  if(activeType!=='Liefern'){showToast('⚠️ Nur für Lieferungen');return;}
+  var o=waOrderData();if(!o.addr){showToast('⚠️ Bitte zuerst die Lieferadresse wählen');return;}
+  var d=drvSel==='*'?null:waDriver(drvSel);if(drvSel!=='*'&&!d){showToast('⚠️ Bitte einen Fahrer wählen');return;}
+  if(waSendTo(d,o)){if(d){curDriver={id:d.id,name:d.name};var c=waCfg();c.last=d.id;waSave(c);}else curDriver={id:'',name:'WhatsApp-Kontakt'};}
+  drvRenderCard();
+}
+function waCopySelected(){
+  var o=waOrderData();if(!o.addr){showToast('⚠️ Bitte zuerst die Lieferadresse wählen');return;}var d=drvSel==='*'?null:waDriver(drvSel);
+  waCopyText(waMessage(Object.assign({},o,{nav:waNav(o.navAddr,d)}),d,waCfg()));
+}
+
+/* ── Verlauf: erneut senden ── */
+function waHistory(i){
+  var o=orderHistory[i];if(!o||o.type!=='Liefern'||!o.address){showToast('⚠️ Keine Lieferadresse gespeichert');return;}
+  var data={no:String(o.id),addr:o.address,name:o.customer||'',phone:o.phone||'',when:o.when||'',pay:o.payment||'',total:o.total,items:o.items||[],note:o.note||'',navAddr:o.navOk===false?'':o.address};
+  var act=waActive(),go=function(d){if(waSendTo(d,data)){o.driver=d?d.name:'WhatsApp-Kontakt';try{localStorage.setItem('pos_orders',JSON.stringify(orderHistory));}catch(e){}if(typeof renderOrderHistory==='function')renderOrderHistory();}};
+  if(act.length===1)go(act[0]);else drvPick(go);
+}
+function drvPick(cb){
+  drvPickCb=cb;var a=waActive();
+  $('drvPickList').innerHTML=a.map(function(d,i){return '<button class="drv-pick" onclick="drvPicked('+i+')"><i class="ti ti-bike"></i><span><b>'+esc(d.name)+'</b><small>'+esc(waPretty(d.phone)||'keine Nummer')+'</small></span></button>';}).join('')+
+    '<button class="drv-pick" onclick="drvPicked(-1)">'+WA_SVG+'<span><b>Kontakt in WhatsApp wählen</b><small>ohne feste Nummer</small></span></button>';
+  $('drvPickOverlay').classList.add('open');
+}
+function drvPicked(i){var cb=drvPickCb,a=waActive();drvPickCb=null;$('drvPickOverlay').classList.remove('open');if(cb)cb(i>=0?a[i]:null);}
+function drvPickClose(){drvPickCb=null;$('drvPickOverlay').classList.remove('open');}
+
+/* ── Einstellungen: Fahrerliste ── */
+function drvNewId(){return 'd'+Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36);}
+function drvRenderSettings(){
+  var l=waDrivers(),c=waCfg(),h='';
+  if(!l.length)h='<div class="drv-empty">Noch keine Fahrer. Mit „Fahrer hinzufügen“ den ersten anlegen.</div>';
+  l.forEach(function(d){var p=waPretty(d.phone);
+    h+='<div class="drv-row'+(d.active===false?' off':'')+'"><span class="drv-av">'+esc((d.name.charAt(0)||'?').toUpperCase())+'</span><div class="drv-info"><b>'+esc(d.name)+(d.id===c.def?'<span class="drv-badge">Standard</span>':'')+'</b>'+
+      '<small>'+(p?esc(p):(d.phone?'<span class="drv-bad">Nummer ungültig</span>':'keine Nummer – Kontakt wird in WhatsApp gewählt'))+(d.map?' · '+esc({google:'Google Maps',apple:'Apple Karten',waze:'Waze'}[d.map]||''):'')+'</small></div>'+
+      '<div class="tgl'+(d.active!==false?' on':'')+'" title="Aktiv" onclick="drvToggleActive(\''+d.id+'\')"></div>'+
+      '<button class="btn btn-ghost btn-xs" onclick="drvOpen(\''+d.id+'\')" aria-label="Bearbeiten"><i class="ti ti-pencil"></i></button>'+
+      '<button class="btn btn-ghost btn-xs" onclick="drvDelete(\''+d.id+'\')" aria-label="Löschen"><i class="ti ti-trash"></i></button></div>';});
+  var el=$('drv-list');if(el)el.innerHTML=h;
+  [['wa-greet','greet'],['wa-cc','cc']].forEach(function(p){var e=$(p[0]);if(e&&document.activeElement!==e)e.value=c[p[1]];});
+  document.querySelectorAll('[data-wa]').forEach(function(e){e.classList.toggle('on',!!c[e.getAttribute('data-wa')]);});
+  var pv=$('wa-preview');if(pv)pv.textContent=waMessage(waSample(),null,c);
+}
+function waSample(){var a='Hauptstraße 12, 49824 Emlichheim';return {no:'1005',addr:a,name:'Max Mustermann',phone:'0170 1234567',when:'Sofort',pay:'Bargeld',total:42,items:[{q:2,n:'#01 Kebap (Klein) · Tzatziki'},{q:1,n:'#19 Hähnchen Pizza (Familie)'}],note:'Bitte klingeln',nav:waNav(a,null),navAddr:a};}
+function waToggle(k){var c=waCfg();c[k]=!c[k];waSave(c);drvRenderSettings();}
+function waSetStr(k,v){var c=waCfg();if(k==='cc'){v=String(v).replace(/\D/g,'').slice(0,4);if(!v)v='49';}else v=String(v).replace(/\*/g,'').replace(/\s+/g,' ').trim().slice(0,60);c[k]=v;waSave(c);drvRenderSettings();drvRenderCard();}
+function waTest(){var a=waActive(),d=a[0]||null,o=waSample();if(waSendTo(d,o))showToast(d?'📲 Test für '+d.name+' geöffnet':'📲 WhatsApp geöffnet');}
+function drvToggleActive(id){var d=waDriver(id);if(!d)return;d.active=d.active===false;persistSettings();drvRenderSettings();drvRenderCard();}
+
+/* ── Fahrer anlegen / bearbeiten ── */
+function drvOpen(id){
+  drvEditId=id||null;var d=id?waDriver(id):null;
+  drvForm={map:d?(d.map||''):'',active:d?d.active!==false:true,def:!!(d&&waCfg().def===d.id)};
+  setVal('drv-name',d?d.name:'');setVal('drv-phone',d?d.phone:'');setText('drv-title',d?'Fahrer bearbeiten':'Fahrer hinzufügen');
+  drvFormRender();$('drvOverlay').classList.add('open');setTimeout(function(){var e=$('drv-name');if(e)e.focus();},60);
+}
+function drvClose(){$('drvOverlay').classList.remove('open');drvEditId=null;}
+function drvFormSet(k,v){drvForm[k]=v;drvFormRender();}
+function drvFormRender(){
+  document.querySelectorAll('#drvOverlay [data-dm]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-dm')===drvForm.map);});
+  var a=$('drv-f-active'),d=$('drv-f-def');if(a)a.classList.toggle('on',!!drvForm.active);if(d)d.classList.toggle('on',!!drvForm.def);drvPhoneHint();
+}
+function drvPhoneHint(){
+  var v=($('drv-phone')&&$('drv-phone').value.trim())||'',n=waNorm(v,waCfg().cc),h=$('drv-hint');if(!h)return;
+  h.className='drv-hint'+(v?(n?' ok':' bad'):'');
+  h.textContent=v?(n?'✓ WhatsApp-Nummer: +'+n:'⚠️ Nummer nicht erkannt (mind. 9 Ziffern, z. B. 0170 1234567 oder +49 170 1234567)'):'Optional – ohne Nummer wählst du den Kontakt in WhatsApp selbst';
+}
+function drvSaveForm(){
+  var name=String(($('drv-name')&&$('drv-name').value)||'').replace(/\s+/g,' ').trim().slice(0,40),phone=String(($('drv-phone')&&$('drv-phone').value)||'').trim().slice(0,30);
+  if(!name){showToast('⚠️ Bitte einen Namen eingeben');return;}
+  if(phone&&!waNorm(phone,waCfg().cc)){showToast('⚠️ Telefonnummer nicht erkannt');return;}
+  settings.drivers=settings.drivers||[];var d=drvEditId?waDriver(drvEditId):null;
+  if(d){d.name=name;d.phone=phone;d.map=drvForm.map;d.active=drvForm.active;}
+  else{d={id:drvNewId(),name:name,phone:phone,map:drvForm.map,active:drvForm.active};settings.drivers.push(d);}
+  var c=waCfg();if(drvForm.def)c.def=d.id;else if(c.def===d.id)c.def='';waSave(c);
+  drvClose();drvRenderSettings();drvRenderCard();showToast('✅ '+name+' gespeichert');
+}
+function drvDelete(id){
+  var d=waDriver(id);if(!d)return;
+  openConfirm('🗑️','Fahrer löschen?',d.name+' wird entfernt.','Löschen','btn-del',function(){
+    settings.drivers=(settings.drivers||[]).filter(function(x){return x.id!==id;});var c=waCfg();if(c.def===id)c.def='';if(c.last===id)c.last='';if(drvSel===id)drvSel='';waSave(c);drvRenderSettings();drvRenderCard();
+  });
 }
 
 /* ══════════ STRASSEN ONLINE LADEN (OpenStreetMap) ══════════
@@ -4066,7 +4526,7 @@ function toggleBestellart(type,el){
 /* ══════════ NAVIGATION ══════════ */
 var currentPage=0;
 function go(i,btn){
-  toggleCart(false);currentPage=i;
+  toggleCart(false);currentPage=i;if(i===2)drvRenderCard();
   document.querySelectorAll('.page').forEach(function(p){var on=parseInt(p.id.replace('pg',''),10)===i;p.classList.toggle('active',on);p.style.transform='';p.style.transition='';});
   var btns=document.querySelectorAll('.sb-btn');btns.forEach(function(b){b.classList.remove('active');});
   var target=btn||btns[i];if(target)target.classList.add('active');
@@ -4516,7 +4976,7 @@ function ptInvData(){
 }
 function ptInvDoc(d){
   var c=ptCfg(),g=ptGeom(),e=esc,cw=ptCw(g);
-  var u=({s:7.5,m:9,l:11}[c.invSize]||9)*Math.min(1.6,Math.max(1,g.w/105)),unit=c.invUnit&&cw>=62;
+  var u=({s:7.5,m:9,l:11}[c.invSize]||9)*Math.min(1.6,Math.max(1,g.w/105)),unit=c.invUnit&&cw>=62&&!d.np;
   var css='body{--u:'+u+'}.hd{background:#000;color:#fff;padding:2.2mm 3mm;display:flex;justify-content:space-between;align-items:center;gap:3mm;font-weight:700;font-size:calc(var(--u)*1.25pt)}'+
     '.hd .nr{border:.3mm solid #fff;border-radius:3mm;padding:.3mm 2mm;font-size:calc(var(--u)*.95pt);white-space:nowrap}.rp{text-align:center;font-weight:700;font-size:calc(var(--u)*.9pt);letter-spacing:.3mm;border:.3mm dashed #000;padding:.8mm;margin:1.2mm 0}'+
     '.ct{text-align:center;font-size:calc(var(--u)*.85pt);color:#333;padding:1mm 0}.mt{display:flex;background:#eee;border-bottom:.2mm solid #bbb}.mt div{flex:1;padding:1.2mm 2mm;font-size:calc(var(--u)*.95pt);font-weight:700}'+
@@ -4539,9 +4999,9 @@ function ptInvDoc(d){
   if(c.invHdr)rows.push('<div class="hd"><span>'+e((d.logo?d.logo+' ':'')+d.name)+'</span><span class="nr">Nr. #'+e(d.no)+'</span></div>'+(d.reprint?'<div class="rp">NACHDRUCK</div>':'')+(c.invContact&&(d.addr||d.phone)?'<div class="ct">'+e([d.addr,d.phone].filter(Boolean).join(' · '))+'</div>':''));
   else if(d.reprint)rows.push('<div class="rp">NACHDRUCK · #'+e(d.no)+'</div>');
   if(c.invMeta)rows.push('<div class="mt"><div><b>Datum</b>'+e(d.date)+'</div><div><b>Uhrzeit</b>'+e(d.time)+'</div><div><b>Bestellart</b>'+e(d.type)+'</div></div>');
-  rows.push('<div class="th"><span class="a">ARTIKEL</span><span class="q">'+(cw<70?'ANZ':'MENGE')+'</span>'+(unit?'<span class="p">EINZELPREIS</span>':'')+'<span class="s">GESAMT</span></div>');
-  d.items.forEach(function(x){rows.push('<div class="it"><span class="a">'+e(x.n)+(x.note?'<i>→ '+e(x.note)+'</i>':'')+'</span><span class="q"><b>'+x.q+'</b></span>'+(unit?'<span class="p">'+fmt(x.p)+'</span>':'')+'<span class="s">'+fmt(x.p*x.q)+'</span></div>');});
-  rows.push('<div class="tt"><div><span>Zwischensumme</span><span>'+fmt(d.sub)+'</span></div>'+(d.del>0?'<div><span>'+e(d.delLbl)+'</span><span>'+fmt(d.del)+'</span></div>':'')+'<div class="g"><span>Gesamtbetrag</span><span>'+fmt(d.total)+'</span></div></div>');
+  rows.push('<div class="th"><span class="a">ARTIKEL</span><span class="q">'+(cw<70?'ANZ':'MENGE')+'</span>'+(unit?'<span class="p">EINZELPREIS</span>':'')+(d.np?'':'<span class="s">GESAMT</span>')+'</div>');
+  d.items.forEach(function(x){rows.push('<div class="it"><span class="a">'+e(x.n)+(x.note?'<i>→ '+e(x.note)+'</i>':'')+'</span><span class="q"><b>'+x.q+'</b></span>'+(unit?'<span class="p">'+fmt(x.p)+'</span>':'')+(d.np?'':'<span class="s">'+fmt(x.p*x.q)+'</span>')+'</div>');});
+  if(!d.np)rows.push('<div class="tt"><div><span>Zwischensumme</span><span>'+fmt(d.sub)+'</span></div>'+(d.del>0?'<div><span>'+e(d.delLbl)+'</span><span>'+fmt(d.del)+'</span></div>':'')+'<div class="g"><span>Gesamtbetrag</span><span>'+fmt(d.total)+'</span></div></div>');
   if(c.invNote&&d.note)rows.push('<div class="nt"><b>ANMERKUNG</b>'+e(d.note)+'</div>');
   if(c.invFoot&&d.foot)rows.push('<div class="ft">'+e(d.foot)+'</div>');
   return ptDoc([rows],css,g);
@@ -4580,13 +5040,6 @@ function ptKitDoc(d){
 function printKitchen(){if(!cart.length){showToast('⚠️ Warenkorb ist leer');return;}ptPrint(ptKitDoc(ptKitData()));}
 
 /* ── Nachdruck aus dem Verlauf ── */
-function reprintOrder(idx){
-  var o=orderHistory[idx];if(!o)return;
-  var d={name:($('set-name')&&$('set-name').value)||settings.name,logo:($('set-logo')&&$('set-logo').value)||settings.logo||'',addr:($('set-addr')&&$('set-addr').value)||'',phone:($('set-phone')&&$('set-phone').value)||'',foot:($('set-footer-msg')&&$('set-footer-msg').value)||'',
-    no:String(o.id),date:o.date,time:o.time,type:o.type,typeLbl:o.type,cust:[o.customer,o.address].filter(Boolean),pay:o.payment||'',items:o.items.map(function(x){return {n:x.n,q:x.q,p:x.p,note:x.note||''};}),
-    sub:o.sub,del:o.del||0,delLbl:'Liefergebühr',total:o.total,note:o.note||'',nav:(o.type==='Liefern'&&o.address)?ptNavLink(o.address,ptCfg()):'',reprint:true};
-  ptPrint(ptInvDoc(d));
-}
 
 /* ── Frei Text (nur der eigene Text) ── */
 var FT_SIZES={s:10,m:13,l:17,xl:22},FT_PREV={s:12,m:14,l:17,xl:21},ftSize='m',ftBold=false;
@@ -4691,6 +5144,7 @@ function updateInvoice(){
     return '<tr><td>'+x.n+(x.note?'<br><small style="color:var(--t3);">→ '+x.note+'</small>':'')+'</td><td><span class="qb">'+x.q+'</span></td><td>'+fmt(x.p)+'</td><td>'+fmt(x.p*x.q)+'</td></tr>';
   }).join(''):'<tr><td colspan="4" style="text-align:center;padding:18px;color:var(--t3);font-size:13px;">Warenkorb ist leer</td></tr>';
   setText('note-txt',($('gen-note')&&$('gen-note').value)||'—');
+  drvRenderCard();
 }
 function selP(el){document.querySelectorAll('.pill').forEach(function(p){p.classList.remove('on');});el.classList.add('on');setText('inv-tp',el.textContent);}
 
@@ -4715,7 +5169,7 @@ function confirmNewOrder(){
 function resetAll(goToStart){
   cart=[];renderCart();var n=new Date();
   setText('inv-d',n.toLocaleDateString('de-DE'));setText('inv-t',n.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}));
-  selCity=null;selStreet=null;addrMode='auto';liefTimeMode='sofort';liefPayment='Bargeld';
+  selCity=null;selStreet=null;addrMode='auto';liefTimeMode='sofort';liefPayment='Bargeld';curDriver=null;drvSel='';
   ['l-name','l-phone','city-inp','gs-inp','l-house','l-house2','street-inp','abh-name','abh-phone','tbl-manual','m-city','m-street','m-house','gen-note'].forEach(function(id){setVal(id,'');});
   $('city-sw').style.display='';setSearchVisible(true);$('city-chip').classList.remove('show');
   $('street-row').style.display='none';$('street-chip').style.display='none';$('house-row').style.display='none';$('lief-sum').classList.remove('show');
