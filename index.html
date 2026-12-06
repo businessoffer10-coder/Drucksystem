@@ -615,7 +615,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 ══════════════════════════════════ */
 .modal-ov{position:fixed;inset:0;background:rgba(0,0,0,0.5);backdrop-filter:blur(6px);z-index:9999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity 0.2s;}
 .modal-ov.open{opacity:1;pointer-events:all;}
-.modal-box{background:var(--surface);border-radius:18px;width:600px;max-width:96vw;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--sh3);transform:translateY(20px) scale(0.97);transition:transform 0.2s;}
+.modal-box{background:var(--surface);border-radius:18px;width:600px;max-width:calc(96 * var(--vw));max-height:calc(90 * var(--vh));display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--sh3);transform:translateY(20px) scale(0.97);transition:transform 0.2s;}
 .modal-ov.open .modal-box{transform:none;}
 .modal-hdr{padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-shrink:0;}
 .modal-info{display:flex;flex-direction:column;gap:2px;}
@@ -685,7 +685,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 ══════════════════════════════════ */
 .conf-ov{position:fixed;inset:0;background:rgba(0,0,0,0.45);backdrop-filter:blur(6px);z-index:99999;display:none;align-items:center;justify-content:center;}
 .conf-ov.open{display:flex;}
-.conf-box{background:var(--surface);border-radius:16px;padding:24px;width:340px;max-width:95vw;border:1px solid var(--border);box-shadow:var(--sh3);display:flex;flex-direction:column;gap:16px;}
+.conf-box{background:var(--surface);border-radius:16px;padding:24px;width:340px;max-width:calc(95 * var(--vw));border:1px solid var(--border);box-shadow:var(--sh3);display:flex;flex-direction:column;gap:16px;}
 .conf-top{display:flex;align-items:center;gap:12px;}
 .conf-icon{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
 .conf-title{font-size:15px;font-weight:700;color:var(--t1);}
@@ -1011,7 +1011,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 /* ── Modals ── */
 .modal-ov{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,8,12,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:9999;}
 .modal-ov.open{opacity:1;pointer-events:auto;}
-.modal-box{display:flex;flex-direction:column;width:min(620px,100%);max-width:100%;max-height:min(90vh,860px);max-height:min(90dvh,860px);background:var(--surface);border-radius:24px;box-shadow:var(--sh3);overflow:hidden;transform:translateY(14px) scale(.985);transition:transform .26s var(--ease);}
+.modal-box{display:flex;flex-direction:column;width:min(620px,100%);max-width:100%;max-height:min(calc(90 * var(--vh)),860px);max-height:min(calc(90 * var(--dvh)),860px);background:var(--surface);border-radius:24px;box-shadow:var(--sh3);overflow:hidden;transform:translateY(14px) scale(.985);transition:transform .26s var(--ease);}
 .modal-ov.open .modal-box{transform:none;}
 .modal-hdr{flex-shrink:0;display:flex;align-items:flex-start;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--border);}
 .modal-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;}
@@ -1109,7 +1109,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
   .ord-bar>div:last-child .btn-back{display:none;}
   .ord-bar>div:last-child .btn{width:40px;padding:0;font-size:0;gap:0;}
   .ord-bar>div:last-child .btn i{font-size:18px;}
-  .cat-badge{max-width:46vw;}
+  .cat-badge{max-width:calc(46 * var(--vw));}
   .cats-scroll{padding:6px 12px 10px;}
   .cat-btn{min-height:44px;}
   .prod-search-bar{padding:10px 12px 4px;}
@@ -1136,7 +1136,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
   .inv-foot .btn-del{flex:0 0 48px;font-size:0;gap:0;padding:0;}
   .inv-foot .btn-del i{font-size:19px;}
   .modal-ov{align-items:flex-end;padding:0;}
-  .modal-box{width:100%;max-height:92vh;max-height:92dvh;border-radius:26px 26px 0 0;transform:translateY(100%);}
+  .modal-box{width:100%;max-height:calc(92 * var(--vh));max-height:calc(92 * var(--dvh));border-radius:26px 26px 0 0;transform:translateY(100%);}
   .modal-box::before{content:'';display:block;flex-shrink:0;width:42px;height:4px;border-radius:2px;background:var(--border2);margin:8px auto 0;}
   .modal-hdr{padding:12px 16px;}
   .modal-body{padding:14px 16px;}
@@ -1189,7 +1189,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
   .prod-search-inp{height:40px;}
   .prod-grid{padding:8px 14px 16px;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));}
   .pg0-body{padding:14px 18px;}
-  .modal-box{max-height:94vh;max-height:94dvh;}
+  .modal-box{max-height:calc(94 * var(--vh));max-height:calc(94 * var(--dvh));}
   .modal-ov{padding:8px;}
 }
 @media screen and (max-width:767px) and (orientation:landscape){
@@ -1484,7 +1484,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 .addr-lbl small{font-weight:500;text-transform:none;color:var(--t3);letter-spacing:0;}
 .addr-or{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--t3);font-weight:600;}
 .addr-or::before,.addr-or::after{content:'';flex:1;height:1px;background:var(--border);}
-#gs-dd{max-height:min(340px,55vh);}
+#gs-dd{max-height:min(340px,calc(55 * var(--vh)));}
 .dd-head{padding:6px 14px;font-size:10px;font-weight:800;color:var(--t3);background:var(--surface2);text-transform:uppercase;letter-spacing:.5px;position:sticky;top:0;z-index:1;border-bottom:1px solid var(--border);}
 .dd-item.active{background:var(--acc-l);}
 .dd-addr{padding:9px 14px;}
@@ -1519,7 +1519,7 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 .st-title b{font-size:17px;color:var(--t1);letter-spacing:-.2px;}
 .st-title span{font-size:12px;color:var(--t3);margin-left:6px;}
 .st-stats{font-size:12px;color:var(--t2);margin-top:2px;}
-.st-list{max-height:min(460px,60vh);overflow-y:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface);}
+.st-list{max-height:min(460px,calc(60 * var(--vh)));overflow-y:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface);}
 .st-letter{padding:4px 14px;font-size:10px;font-weight:800;color:var(--acc);background:var(--surface2);position:sticky;top:0;z-index:1;letter-spacing:.5px;border-bottom:1px solid var(--border);}
 .st-row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--border);}
 .st-row:hover{background:var(--acc-ll);}
@@ -1760,6 +1760,16 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
 .cust-it em{font-style:normal;font-size:11px;font-weight:700;color:var(--acc-text);background:var(--acc-l);border-radius:999px;padding:1px 7px;margin-left:4px;}
 .cust-it small{display:flex;align-items:flex-start;gap:4px;margin-top:2px;font-size:12px;color:var(--t2);}
 .cust-it small i{font-size:13px;color:var(--t3);flex-shrink:0;margin-top:1px;}
+
+
+/* ── Anzeigegröße: Seiten + Dialoge werden vergrößert, Menüleiste nicht ── */
+:root{--ui-zoom:1;--vh:1vh;--vw:1vw;--dvh:1dvh;}
+.page,.modal-box,.conf-box{zoom:var(--ui-zoom);--vh:calc(1vh / var(--ui-zoom));--vw:calc(1vw / var(--ui-zoom));--dvh:calc(1dvh / var(--ui-zoom));}
+.zm-row{display:flex;align-items:center;gap:10px;}
+.zm-row input[type=range]{flex:1;min-width:0;accent-color:var(--acc);height:28px;}
+.zm-btn{width:42px;height:42px;flex-shrink:0;border:1.5px solid var(--border);border-radius:12px;background:var(--surface2);font-size:20px;font-weight:700;cursor:pointer;color:var(--t1);font-family:inherit;}
+.zm-btn:hover{border-color:var(--acc);}
+.zm-val{min-width:58px;text-align:right;font-size:15px;color:var(--t1);}
 
 /* ═══ PRINT FIXES (must stay last) ═══ */
 @media print{
@@ -2430,6 +2440,21 @@ html,body{height:100%;width:100%;overflow:hidden;margin:0;padding:0;}
           <div class="set-panel" id="spanel-7">
             <div class="sp-hdr">🎨 Design & Farben</div>
             <div class="sp-body">
+
+              <section class="pt-sec" id="zoom-sec">
+                <div class="pt-ttl"><i class="ti ti-search"></i>Anzeigegröße<small>vergrößert den Inhalt der Seiten</small></div>
+                <div class="zm-row">
+                  <button class="zm-btn" onclick="uiZoomStep(-5)" aria-label="Kleiner">−</button>
+                  <input type="range" id="zm-range" min="70" max="200" step="5" value="100" oninput="uiZoomLive(this.value)" onchange="setUiZoom(this.value)" aria-label="Anzeigegröße"/>
+                  <button class="zm-btn" onclick="uiZoomStep(5)" aria-label="Größer">+</button>
+                  <b class="zm-val" id="zm-val">100 %</b>
+                </div>
+                <div class="vl-chips" id="zm-presets">
+                  <button class="xt-chip" data-z="80" onclick="setUiZoom(80)">80 %</button><button class="xt-chip" data-z="90" onclick="setUiZoom(90)">90 %</button><button class="xt-chip on" data-z="100" onclick="setUiZoom(100)">100 %</button><button class="xt-chip" data-z="110" onclick="setUiZoom(110)">110 %</button>
+                  <button class="xt-chip" data-z="125" onclick="setUiZoom(125)">125 %</button><button class="xt-chip" data-z="150" onclick="setUiZoom(150)">150 %</button><button class="xt-chip" data-z="175" onclick="setUiZoom(175)">175 %</button><button class="xt-chip" data-z="200" onclick="setUiZoom(200)">200 %</button>
+                </div>
+                <div class="drv-hint" id="zm-note"></div>
+              </section>
               <div>
                 <span class="sp-lbl">Farbthema wählen — wird sofort angewendet und gespeichert</span>
                 <div id="theme-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:10px;"></div>
@@ -3169,6 +3194,7 @@ function applySettings(){
   setInvMode(settings.invMode||'numeric');
   applyFtStyle();
   ptRenderUi();
+  applyUiZoom();
   liveUpdateSettings();
 }
 function loadCustomProds(){
@@ -3247,6 +3273,7 @@ function ioSanitizeSettings(raw,W){
   if(typeof raw.ftBold==='boolean')s.ftBold=raw.ftBold;
   if(typeof raw.histPrices==='boolean')s.histPrices=raw.histPrices;
   if(typeof raw.custAuto==='boolean')s.custAuto=raw.custAuto;
+  var uz=ioNum(raw.uiZoom,70,200,null);if(uz!==null)s.uiZoom=Math.round(uz/5)*5;
   if(ioObj(raw.print)){var pp={};Object.keys(PT_DEF).forEach(function(k){var v=raw.print[k],d=PT_DEF[k];
     if(typeof d==='boolean'){if(typeof v==='boolean')pp[k]=v;}
     else if(k==='paper'){if(typeof v==='string'&&(PT_PAPERS[v]||v==='custom'))pp[k]=v;}
@@ -3558,6 +3585,30 @@ function playSound(type){
 
 /* ══════════ ORDER HISTORY ══════════ */
 var orderHistory=[];
+/* ══════════ ANZEIGEGRÖSSE (Vergrößerung des Seiteninhalts) ══════════
+   CSS „zoom“ auf den Seiten und Dialogen; Menüleiste bleibt unverändert. Viewport-Einheiten werden durch --vh/--vw ausgeglichen. */
+var uiZoomT=null;
+function uiZoomSupported(){try{return !!(window.CSS&&CSS.supports&&CSS.supports('zoom','1.5'));}catch(e){return false;}}
+function uiZoomPct(){var p=Math.round(Number(settings&&settings.uiZoom));return (p>=70&&p<=200)?p:100;}
+/* Obergrenze: der „virtuelle“ Platz darf nicht kleiner werden als das Layout braucht (Breite je nach Layout, Höhe ≥ 360 px) */
+function uiZoomMax(){
+  var wrap=$('pages-wrap'),w=(wrap&&wrap.clientWidth)||window.innerWidth||1024,h=(wrap&&wrap.clientHeight)||window.innerHeight||768,vw=window.innerWidth||w;
+  var minW=vw<768?320:(vw<1100?480:520),m=Math.min(w/minW,h/360);return Math.max(100,Math.min(200,Math.floor(m*20)*5));
+}
+function uiZoomEff(){return Math.max(70,Math.min(uiZoomPct(),uiZoomMax()));}
+function applyUiZoom(){document.documentElement.style.setProperty('--ui-zoom',String(uiZoomSupported()?uiZoomEff()/100:1));uiZoomRender();}
+function uiZoomRender(){
+  var p=uiZoomPct(),eff=uiZoomEff(),r=$('zm-range');
+  if(r&&document.activeElement!==r)r.value=String(p);
+  setText('zm-val',p+' %');
+  document.querySelectorAll('#zm-presets .xt-chip').forEach(function(b){b.classList.toggle('on',Number(b.getAttribute('data-z'))===p);});
+  var n=$('zm-note');if(n)n.textContent=!uiZoomSupported()?'Dieser Browser unterstützt die Vergrößerung nicht (Chrome, Edge, Safari, Firefox ab Version 126).':(eff<p?'Auf diesem Bildschirm wirkt höchstens '+eff+' % (sonst wird der Platz zu knapp).':(p===100?'Standardgröße':'Aktiv: '+p+' %'));
+}
+function uiZoomLive(v){setText('zm-val',Math.round(Number(v))+' %');}
+function setUiZoom(v){var p=Math.round(Number(v)/5)*5;p=Math.max(70,Math.min(200,p||100));settings.uiZoom=p;persistSettings();applyUiZoom();}
+function uiZoomStep(d){setUiZoom(uiZoomPct()+d);}
+window.addEventListener('resize',function(){clearTimeout(uiZoomT);uiZoomT=setTimeout(applyUiZoom,120);});
+
 /* ══════════ KUNDEN ERKENNEN (aus dem Verlauf, nur lokal) ══════════
    Es gibt keine eigene Kundendatei: Vorschläge entstehen aus den gespeicherten Bestellungen. „Verlauf leeren“ löscht daher alles. */
 var custList={l:[],a:[]};
